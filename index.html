@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dee Hnatko | Tri-City Real Estate — RE/MAX Sabre Realty Group, Port Coquitlam BC</title>
+<meta name="description" content="Dee Hnatko, Personal Real Estate Corporation with RE/MAX Sabre Realty Group. 25 years helping buyers and sellers across the Tri-Cities — Coquitlam, Port Coquitlam, Port Moody — and Greater Vancouver. Free home evaluation.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink: '#08090C', coal: '#101218', card: '#151823', coral: '#FF5C35', coralDark: '#E84A24', cream: '#F5EFE3', muted: '#9AA0AE' },
+  fontFamily: { display: ['"Space Grotesk"','sans-serif'], body: ['Inter','sans-serif'] }
+}}}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:#08090C;color:#EDEEF2}
+  .grad-text{background:linear-gradient(90deg,#FF5C35,#FFB25E);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-grid{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-item.open .faq-a{max-height:220px}
+  .faq-item.open .faq-chev{transform:rotate(180deg)}
+  .faq-chev{transition:transform .3s ease}
+</style>
+</head>
+<body class="font-body antialiased">
+
+<!-- ============ CONCEPT NOTICE — visible on every page ============ -->
+<div class="bg-coral text-white text-center text-[13px] sm:text-sm font-medium px-4 py-2.5 leading-snug">
+  Unsolicited redesign concept by <a href="https://moinweb.info" class="underline font-semibold" target="_blank" rel="noopener">MoinWeb</a> — not the official website of Dee Hnatko / Tri-City Real Estate.
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-50 bg-ink/90 backdrop-blur border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="w-9 h-9 rounded-lg bg-coral flex items-center justify-center font-display font-bold text-lg text-white">DH</span>
+      <span class="leading-tight">
+        <span class="block font-display font-700 font-bold text-[15px] tracking-wide">DEE HNATKO</span>
+        <span class="block text-[11px] tracking-[0.18em] text-muted uppercase">Tri-City Real Estate · RE/MAX Sabre</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm text-muted">
+      <a href="index.html" class="text-white font-medium">Home</a>
+      <a href="about.html" class="hover:text-white">About Dee</a>
+      <a href="index.html#services" class="hover:text-white">Services</a>
+      <a href="index.html#areas" class="hover:text-white">Areas</a>
+      <a href="index.html#faq" class="hover:text-white">FAQ</a>
+      <a href="contact.html" class="hover:text-white">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+16048313215" class="hidden sm:inline-flex items-center gap-2 bg-coral hover:bg-coralDark text-white text-sm font-semibold px-4 py-2 rounded-full transition">📞 604-831-3215</a>
+      <a href="contact.html" class="md:hidden text-sm font-semibold border border-white/25 rounded-full px-3 py-1.5">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden hero-grid">
+  <div class="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full bg-coral/20 blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-0 -left-40 w-[380px] h-[380px] rounded-full bg-[#2B4CFF]/15 blur-[110px] pointer-events-none"></div>
+  <div class="relative max-w-6xl mx-auto px-5 pt-16 pb-14 sm:pt-24 sm:pb-20 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <p class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-coral bg-coral/10 border border-coral/30 rounded-full px-3 py-1.5">Port Coquitlam · Tri-Cities · Greater Vancouver</p>
+      <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] mt-5">
+        Find your place in the <span class="grad-text">Tri-Cities.</span><br>Then get packing.
+      </h1>
+      <p class="text-muted text-base sm:text-lg leading-relaxed mt-5 max-w-xl">
+        Dee Hnatko has spent 25 years helping buyers and sellers across Coquitlam, Port Coquitlam and Port Moody — with the staging eye of an interior decorator and the track record of a RE/MAX Hall of Fame agent.
+      </p>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="contact.html" class="bg-coral hover:bg-coralDark text-white font-semibold px-6 py-3.5 rounded-full transition">Book a Free Home Evaluation →</a>
+        <a href="about.html" class="border border-white/25 hover:border-white/60 font-semibold px-6 py-3.5 rounded-full transition">Meet Dee</a>
+      </div>
+      <div class="flex flex-wrap gap-x-8 gap-y-3 mt-10 text-sm">
+        <div><p class="font-display font-bold text-2xl text-white">25 <span class="text-coral text-base">yrs</span></p><p class="text-muted">Real estate experience</p></div>
+        <div><p class="font-display font-bold text-2xl text-white">5.0 ★</p><p class="text-muted">24 reviews on Birdeye</p></div>
+        <div><p class="font-display font-bold text-2xl text-white">Top 10%</p><p class="text-muted">MLS® Medallion Club</p></div>
+      </div>
+    </div>
+
+    <!-- CSS/SVG visual: stylised Tri-City skyline + home card (no photos) -->
+    <div class="relative">
+      <div class="rounded-3xl bg-gradient-to-br from-[#1B2233] via-[#141824] to-[#0E1017] border border-white/10 p-6 sm:p-8 shadow-2xl">
+        <svg viewBox="0 0 480 220" class="w-full h-auto" role="img" aria-label="Illustration of Tri-City homes and skyline">
+          <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5C35" stop-opacity=".55"/><stop offset="1" stop-color="#FF5C35" stop-opacity="0"/></linearGradient></defs>
+          <circle cx="400" cy="42" r="26" fill="#FFB25E" opacity=".9"/>
+          <path d="M0 200 L0 120 L40 120 L40 90 L80 90 L80 140 L120 140 L120 70 L170 70 L170 130 L210 130 L210 100 L260 100 L260 150 L300 150 L300 80 L350 80 L350 140 L390 140 L390 110 L430 110 L430 160 L480 160 L480 200 Z" fill="#232A3D"/>
+          <g fill="#FFB25E" opacity=".85"><rect x="28" y="135" width="10" height="12"/><rect x="58" y="105" width="10" height="12"/><rect x="140" y="88" width="10" height="12"/><rect x="188" y="112" width="10" height="12"/><rect x="318" y="98" width="10" height="12"/><rect x="408" y="126" width="10" height="12"/></g>
+          <path d="M150 200 L150 150 L200 120 L250 150 L250 200 Z" fill="#FF5C35"/>
+          <rect x="188" y="168" width="24" height="32" rx="2" fill="#08090C"/>
+          <path d="M150 150 L200 120 L250 150" fill="none" stroke="#FFB25E" stroke-width="4" stroke-linecap="round"/>
+          <path d="M0 200 H480" stroke="#3A4157" stroke-width="3"/>
+          <g stroke="#3A4157" stroke-width="2"><path d="M60 200 q10 -14 20 0 t20 0 t20 0"/><path d="M330 200 q10 -14 20 0 t20 0 t20 0"/></g>
+        </svg>
+        <div class="flex items-center justify-between mt-4">
+          <div>
+            <p class="font-display font-semibold">“Get Packing!”</p>
+            <p class="text-muted text-sm">Dee's promise to every client — stress-free moves, start to finish.</p>
+          </div>
+          <span class="shrink-0 bg-white/10 border border-white/15 text-xs font-semibold rounded-full px-3 py-1.5">RE/MAX Hall of Fame</span>
+        </div>
+      </div>
+      <div class="absolute -bottom-5 -left-3 sm:-left-6 bg-card border border-white/10 rounded-2xl px-4 py-3 shadow-xl flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-coral/15 text-coral flex items-center justify-center text-lg">★</span>
+        <div class="text-sm"><p class="font-semibold">5.0-star rated</p><p class="text-muted text-xs">24 client reviews · Birdeye</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="border-y border-white/10 bg-coal">
+  <div class="max-w-6xl mx-auto px-5 py-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm text-muted">
+    <span>🏆 <strong class="text-white">RE/MAX Hall of Fame</strong></span>
+    <span>🥇 <strong class="text-white">Gold Master Medallion</strong></span>
+    <span>🎖️ <strong class="text-white">MLS® Medallion Club — Top 10%</strong></span>
+    <span>💯 <strong class="text-white">RE/MAX 100% Club</strong></span>
+    <span>⭐ <strong class="text-white">Top 100 RE/MAX — Customer Satisfaction</strong></span>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="max-w-6xl mx-auto px-5 py-16 sm:py-20">
+  <p class="text-coral text-xs font-semibold tracking-[0.2em] uppercase">What Dee does</p>
+  <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">Buying, selling &amp; relocating — handled end to end</h2>
+  <p class="text-muted mt-3 max-w-2xl">From first-time buyers to seasoned movers, Dee guides every step: staging, pricing, MLS® search, financing, inspections and closing.</p>
+
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">🔑</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Buying a Home</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">First-time buyer or dream-home hunter — Dee narrows the MLS® search to homes that truly fit your budget and your life, then walks you through pre-qualification, viewings and closing.</p>
+      <a href="contact.html" class="text-coral text-sm font-semibold mt-4 inline-block">Start your search →</a>
+    </article>
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">🏡</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Selling Your Home</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">Free home evaluation, honest market pricing and staging advice from a former interior decorator — so your home shows its best and sells for what it's worth.</p>
+      <a href="contact.html" class="text-coral text-sm font-semibold mt-4 inline-block">Get a free evaluation →</a>
+    </article>
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">🧳</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Relocation</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">Moving to the Tri-Cities or Greater Vancouver from elsewhere in Canada or abroad? Dee helps relocating families settle in — neighbourhoods, schools, commute and all.</p>
+      <a href="contact.html" class="text-coral text-sm font-semibold mt-4 inline-block">Plan your move →</a>
+    </article>
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">🏢</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Condos &amp; New Construction</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">Condos, townhomes and brand-new builds across the Tri-Cities — with a critical eye for build quality, strata details and long-term value.</p>
+    </article>
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">💎</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Luxury &amp; Investment</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">Luxury homes and investment properties, priced and positioned with 25 years of local market knowledge behind every number.</p>
+    </article>
+    <article class="bg-card border border-white/10 rounded-2xl p-6 hover:border-coral/50 transition">
+      <span class="text-3xl">🛋️</span>
+      <h3 class="font-display font-semibold text-xl mt-4">Home Staging Advice</h3>
+      <p class="text-muted text-sm leading-relaxed mt-2">Dee's background as an interior decorator means she sees the potential in a home — and shows buyers how to see it too.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="bg-coal border-y border-white/10">
+  <div class="max-w-6xl mx-auto px-5 py-16 sm:py-20 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <p class="text-coral text-xs font-semibold tracking-[0.2em] uppercase">Why clients choose Dee</p>
+      <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">The right agent for the right job</h2>
+      <p class="text-muted mt-4 leading-relaxed">Dee's own words say it best: she has worked as a residential Realtor for over 20 years and has truly found her calling. Most of her business comes from referrals — clients who trusted her once and send their friends and family back.</p>
+      <ul class="mt-6 space-y-3 text-sm">
+        <li class="flex gap-3"><span class="text-coral font-bold">✓</span><span><strong>25 years of local experience</strong> — Tri-Cities and Greater Vancouver, through every kind of market.</span></li>
+        <li class="flex gap-3"><span class="text-coral font-bold">✓</span><span><strong>Interior decorator's eye</strong> — staging and spotting potential other agents miss.</span></li>
+        <li class="flex gap-3"><span class="text-coral font-bold">✓</span><span><strong>Referral-driven business</strong> — built on trust, not ads.</span></li>
+        <li class="flex gap-3"><span class="text-coral font-bold">✓</span><span><strong>English &amp; Greek spoken</strong> — serving a diverse community.</span></li>
+        <li class="flex gap-3"><span class="text-coral font-bold">✓</span><span><strong>Gives back</strong> — a portion of every sale supports Children's Miracle Network, plus an Annual Blanket Drive for the homeless.</span></li>
+      </ul>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="bg-card border border-white/10 rounded-2xl p-6"><p class="font-display font-bold text-3xl text-coral">25</p><p class="text-muted text-sm mt-1">Years in real estate (RE/MAX profile)</p></div>
+      <div class="bg-card border border-white/10 rounded-2xl p-6"><p class="font-display font-bold text-3xl text-coral">5.0 ★</p><p class="text-muted text-sm mt-1">Average rating · 24 reviews (Birdeye)</p></div>
+      <div class="bg-card border border-white/10 rounded-2xl p-6"><p class="font-display font-bold text-3xl text-coral">Top 100</p><p class="text-muted text-sm mt-1">RE/MAX agents in Western Canada for customer satisfaction</p></div>
+      <div class="bg-card border border-white/10 rounded-2xl p-6"><p class="font-display font-bold text-3xl text-coral">2</p><p class="text-muted text-sm mt-1">Languages — English &amp; Greek</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS ============ -->
+<section id="areas" class="max-w-6xl mx-auto px-5 py-16 sm:py-20">
+  <p class="text-coral text-xs font-semibold tracking-[0.2em] uppercase">Where Dee works</p>
+  <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">The Tri-Cities — and all of Greater Vancouver</h2>
+  <div class="flex flex-wrap gap-3 mt-8">
+    <span class="bg-coral text-white font-semibold rounded-full px-5 py-2.5 text-sm">Coquitlam</span>
+    <span class="bg-coral text-white font-semibold rounded-full px-5 py-2.5 text-sm">Port Coquitlam</span>
+    <span class="bg-coral text-white font-semibold rounded-full px-5 py-2.5 text-sm">Port Moody</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">Vancouver</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">Burnaby</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">New Westminster</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">Maple Ridge</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">Pitt Meadows</span>
+    <span class="bg-card border border-white/15 rounded-full px-5 py-2.5 text-sm">Langley</span>
+  </div>
+  <p class="text-muted text-sm mt-6">Service areas as listed on Dee's RE/MAX profile and her website: the Tri-Cities first, with coverage across Metro Vancouver.</p>
+</section>
+
+<!-- ============ TESTIMONIALS (real, cited) ============ -->
+<section class="bg-coal border-y border-white/10">
+  <div class="max-w-6xl mx-auto px-5 py-16 sm:py-20">
+    <p class="text-coral text-xs font-semibold tracking-[0.2em] uppercase">Client testimonials</p>
+    <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">What clients say about Dee</h2>
+    <p class="text-muted mt-3 text-sm">Real reviews published on Dee's own website and on Birdeye. Quoted with attribution — read them all at the sources linked below.</p>
+    <div class="grid md:grid-cols-3 gap-5 mt-10">
+      <figure class="bg-card border border-white/10 rounded-2xl p-6">
+        <p class="text-coral text-lg tracking-widest">★★★★★</p>
+        <blockquote class="text-sm leading-relaxed mt-3">“Our experience listing our home with Dee Hnatko was an excellent one. Dee advised us expertly throughout the process and handled everything in a professional manner. We were thrilled to get two offers on our home within two days of listing.”</blockquote>
+        <figcaption class="text-muted text-xs mt-4">— Meryl and Jack Glazier, sold through Dee · <a class="underline" href="https://homeforsalevancouverbc.com/testimonials.html" target="_blank" rel="noopener">homeforsalevancouverbc.com</a></figcaption>
+      </figure>
+      <figure class="bg-card border border-white/10 rounded-2xl p-6">
+        <p class="text-coral text-lg tracking-widest">★★★★★</p>
+        <blockquote class="text-sm leading-relaxed mt-3">“Dee did an amazing job for us as a real estate agent. She totally cleared her schedule during the holiday season to accommodate our short time in the area… We were very impressed by her knowledge, critical eye, great personality and professionalism.”</blockquote>
+        <figcaption class="text-muted text-xs mt-4">— Sylvia and Nick, bought through Dee · <a class="underline" href="https://homeforsalevancouverbc.com/testimonials.html" target="_blank" rel="noopener">homeforsalevancouverbc.com</a></figcaption>
+      </figure>
+      <figure class="bg-card border border-white/10 rounded-2xl p-6">
+        <p class="text-coral text-lg tracking-widest">★★★★★</p>
+        <blockquote class="text-sm leading-relaxed mt-3">“I recommend Dee to everyone I know who's looking for a realtor, because I adore working with her! She sold our first apartment, helped us buy our first townhouse, and sold that too when we outgrew it.”</blockquote>
+        <figcaption class="text-muted text-xs mt-4">— Birdeye review · <a class="underline" href="https://reviews.birdeye.com/re-max-sabre-realty-group-dee-hnatko-173504548429607" target="_blank" rel="noopener">Birdeye — 5.0 ★, 24 reviews</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="max-w-4xl mx-auto px-5 py-16 sm:py-20">
+  <p class="text-coral text-xs font-semibold tracking-[0.2em] uppercase">Questions, answered</p>
+  <h2 class="font-display font-bold text-3xl sm:text-4xl mt-2">Frequently asked questions</h2>
+  <div class="mt-8 space-y-3">
+    <div class="faq-item bg-card border border-white/10 rounded-2xl">
+      <button class="faq-q w-full flex justify-between items-center gap-4 text-left px-6 py-5 font-display font-semibold">How much is my home worth?<span class="faq-chev text-coral">⌄</span></button>
+      <div class="faq-a px-6"><p class="text-muted text-sm leading-relaxed pb-5">Dee offers a free home evaluation — she researches comparable sales in your neighbourhood and gives you an honest market value, with no obligation. <a href="contact.html" class="text-coral underline">Request yours here</a>.</p></div>
+    </div>
+    <div class="faq-item bg-card border border-white/10 rounded-2xl">
+      <button class="faq-q w-full flex justify-between items-center gap-4 text-left px-6 py-5 font-display font-semibold">I'm a first-time buyer. Where do I start?<span class="faq-chev text-coral">⌄</span></button>
+      <div class="faq-a px-6"><p class="text-muted text-sm leading-relaxed pb-5">Start with pre-qualification so you know your price range, then Dee uses her knowledge of the BC market and the MLS® system to find homes that match — guiding you through financing, inspections and closing.</p></div>
+    </div>
+    <div class="faq-item bg-card border border-white/10 rounded-2xl">
+      <button class="faq-q w-full flex justify-between items-center gap-4 text-left px-6 py-5 font-display font-semibold">Which areas do you serve?<span class="faq-chev text-coral">⌄</span></button>
+      <div class="faq-a px-6"><p class="text-muted text-sm leading-relaxed pb-5">The Tri-Cities — Coquitlam, Port Coquitlam and Port Moody — plus Vancouver, Burnaby, New Westminster, Langley, Maple Ridge and Pitt Meadows across Greater Vancouver.</p></div>
+    </div>
+    <div class="faq-item bg-card border border-white/10 rounded-2xl">
+      <button class="faq-q w-full flex justify-between items-center gap-4 text-left px-6 py-5 font-display font-semibold">Do you help people relocating to BC?<span class="faq-chev text-coral">⌄</span></button>
+      <div class="faq-a px-6"><p class="text-muted text-sm leading-relaxed pb-5">Yes — relocation is one of Dee's specialties, along with condos, new construction, investment properties and luxury homes. She helps relocating families with neighbourhoods, staging referrals and the full move.</p></div>
+    </div>
+    <div class="faq-item bg-card border border-white/10 rounded-2xl">
+      <button class="faq-q w-full flex justify-between items-center gap-4 text-left px-6 py-5 font-display font-semibold">How do I reach Dee directly?<span class="faq-chev text-coral">⌄</span></button>
+      <div class="faq-a px-6"><p class="text-muted text-sm leading-relaxed pb-5">Call or text her cell at <a href="tel:+16048313215" class="text-coral underline">604-831-3215</a>, email <a href="mailto:dhnatko@remax.net" class="text-coral underline">dhnatko@remax.net</a>, or use the <a href="contact.html" class="text-coral underline">contact page</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="max-w-6xl mx-auto px-5 pb-16 sm:pb-20">
+  <div class="rounded-3xl bg-gradient-to-r from-coral to-[#FF8A3D] p-8 sm:p-12 text-center">
+    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">Ready to make your move?</h2>
+    <p class="text-white/90 mt-3 max-w-xl mx-auto">Whether you're buying your first condo or selling the family home, Dee is ready to help. Remember — when you work with Dee Hnatko, you better get packing!</p>
+    <div class="flex flex-wrap justify-center gap-3 mt-7">
+      <a href="contact.html" class="bg-ink text-white font-semibold px-6 py-3.5 rounded-full">Contact Dee</a>
+      <a href="tel:+16048313215" class="bg-white text-ink font-semibold px-6 py-3.5 rounded-full">Call 604-831-3215</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="border-t border-white/10 bg-coal">
+  <div class="max-w-6xl mx-auto px-5 py-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+    <div>
+      <p class="font-display font-bold text-lg">Dee Hnatko</p>
+      <p class="text-muted mt-1">Personal Real Estate Corporation<br>Sales Representative<br>RE/MAX Sabre Realty Group</p>
+      <p class="text-muted mt-3">Your real estate provider in the Tri-Cities area.</p>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-3">Contact</p>
+      <ul class="text-muted space-y-2">
+        <li>Cell: <a href="tel:+16048313215" class="text-white hover:underline">604-831-3215</a></li>
+        <li>Office: <a href="tel:+16049420606" class="text-white hover:underline">604-942-0606</a></li>
+        <li>Toll free: <a href="tel:+18889420606" class="text-white hover:underline">888-942-0606</a></li>
+        <li>Email: <a href="mailto:dhnatko@remax.net" class="text-white hover:underline">dhnatko@remax.net</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-3">Office</p>
+      <p class="text-muted">RE/MAX Sabre Realty Group<br>340 – 2755 Lougheed Highway<br>Port Coquitlam, BC V3B 5Y9</p>
+      <p class="text-muted mt-3">Areas: Coquitlam · Port Coquitlam · Port Moody · Greater Vancouver</p>
+    </div>
+    <div>
+      <p class="font-display font-semibold mb-3">Follow</p>
+      <ul class="text-muted space-y-2">
+        <li><a href="https://www.facebook.com/deehnatko" target="_blank" rel="noopener" class="hover:text-white">Facebook — facebook.com/deehnatko</a></li>
+        <li><a href="https://www.linkedin.com/in/deehnatko" target="_blank" rel="noopener" class="hover:text-white">LinkedIn — linkedin.com/in/deehnatko</a></li>
+        <li><a href="https://www.remax.ca/bc/dee-hnatko-107321-ag" target="_blank" rel="noopener" class="hover:text-white">RE/MAX profile — remax.ca</a></li>
+        <li><a href="https://homeforsalevancouverbc.com/" target="_blank" rel="noopener" class="hover:text-white">Current official site — homeforsalevancouverbc.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-5 py-5 text-xs text-muted space-y-2">
+      <p>MLS® &amp; listing data note: real estate listing data on Dee's current site comes in part from the MLS® Reciprocity program of the Greater Vancouver REALTORS® (GVR), the Fraser Valley Real Estate Board (FVREB) or the Chilliwack and District Real Estate Board (CADREB).</p>
+      <p><strong class="text-white">Unsolicited redesign concept by <a href="https://moinweb.info" class="underline" target="_blank" rel="noopener">MoinWeb</a> — not the official website of Dee Hnatko / Tri-City Real Estate, and not affiliated with Dee Hnatko or RE/MAX.</strong> Contact details shown are Dee's real public business details, for outreach purposes.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item');
+    const wasOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+</body>
+</html>
